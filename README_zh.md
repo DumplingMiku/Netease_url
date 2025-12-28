@@ -31,7 +31,7 @@
 複製 `backend/.env.example` 到 `backend/.env` 並將 `MUSIC_API_BASE_URL` 更新為您實際的 API 端點。
 
 ```
-MUSIC_API_BASE_URL=https://external-music-api.example.com
+MUSIC_API_BASE_URL=https://external-music-api.example.com/api/music
 ```
 
 ### 前端環境 (`frontend/.env.example`)

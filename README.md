@@ -31,7 +31,7 @@ Before running the application, you need to create `.env` files for both the fro
 Copy `backend/.env.example` to `backend/.env` and update the `MUSIC_API_BASE_URL` with your actual API endpoint.
 
 ```
-MUSIC_API_BASE_URL=https://external-music-api.example.com
+MUSIC_API_BASE_URL=https://external-music-api.example.com/api/music
 ```
 
 ### Frontend Environment (`frontend/.env.example`)
